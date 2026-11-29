@@ -1,0 +1,16 @@
+# Visual Studio
+.vs/
+
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Virtual environments
+venv/
+.venv/
+
+# Pytest cache
+.pytest_cache/
+
+# IDE files
+.idea/
